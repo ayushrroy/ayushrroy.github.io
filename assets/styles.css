@@ -75,7 +75,7 @@ body { margin: 0; background: #fff; }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior: auto; } }
 #portfolio-review .pf-profile { text-align: center; }
 #portfolio-review .pf-photo { padding: 0; overflow: hidden; margin: 0 auto 18px; display: block; }
-#portfolio-review .pf-photo img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: 50% 25%; image-orientation: from-image; }
+#portfolio-review .pf-photo img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: 50% 0%; image-orientation: from-image; }
 #portfolio-review .pf-profile ul { width: fit-content; max-width: 100%; margin: 20px auto 0; text-align: left; }
 #portfolio-review .pf-profile li { flex-wrap: nowrap; align-items: center; gap: 9px; }
 #portfolio-review .profile-icon { width: 16px; height: 16px; flex: 0 0 16px; color: #62666a; }
